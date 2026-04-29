@@ -13,8 +13,20 @@ import { NavLink, useNavigate } from "react-router-dom";
 import { useStore } from "../../../app/Store";
 
 const Sidebar = () => {
-    const navigate = useNavigate();
     const setToken = useStore((state) => state.setToken);
+    const {Token} = useStore();
+
+const tokenData = JSON.parse(Token || "{}");
+
+const email = tokenData?.email || "";
+
+const displayName = email
+  ? email.split("@")[0]
+      .replace(/[._]/g, " ")
+      .replace(/\b\w/g, (char: string) => char.toUpperCase())
+  : "Dr. Rachel Kim";
+
+
 
     const handleLogout = () => {
     setToken(null);
@@ -24,7 +36,8 @@ const Sidebar = () => {
 
     localStorage.removeItem("user");
     window.location.reload();
-    navigate("/login");
+        window.location.href="/login"
+
   };
 
   return (
@@ -127,7 +140,7 @@ const Sidebar = () => {
           </div>
 
           <div className="user__info">
-            <p>Dr. Rachel Kim</p>
+  <p>{displayName}</p>
             <span>Chief Medical Officer</span>
           </div>
 

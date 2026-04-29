@@ -12,11 +12,11 @@ const NotFound = () => {
   return (
     <div
       style={{
-        height: "100vh",
+        height: "81vh",
         display: "flex",
         alignItems: "center",
         justifyContent: "center",
-        background: "#f7f8f7",
+        background: "#f5f3ef",
         fontFamily: "Inter, sans-serif",
         padding: "20px",
       }}
@@ -48,7 +48,7 @@ const NotFound = () => {
           style={{
             marginTop: "18px",
             marginBottom: "10px",
-            fontSize: "22px",
+            fontSize: "18px",
             color: "#111827",
           }}
         >
@@ -57,7 +57,7 @@ const NotFound = () => {
 
         <p
           style={{
-            fontSize: "14px",
+            fontSize: "11px",
             color: "#7b746d",
             lineHeight: 1.6,
             marginBottom: "28px",
@@ -73,8 +73,8 @@ const NotFound = () => {
             display: "inline-flex",
             alignItems: "center",
             justifyContent: "center",
-            height: "44px",
-            padding: "0 20px",
+            height: "36px",
+            padding: "0 15px",
             borderRadius: "12px",
             background: "#145243",
             color: "#fff",

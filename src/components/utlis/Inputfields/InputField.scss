@@ -36,3 +36,28 @@
      margin: 0 !important;
     }
 }
+.input-field__wrapper {
+  position: relative;
+}
+
+.input-field__input {
+  width: 100%;
+  padding-right: 45px;
+}
+
+.input-field__toggle {
+  position: absolute;
+  top: 50%;
+  right: 14px;
+  transform: translateY(-50%);
+
+  border: none;
+  background: transparent;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+  color: #6b7280;
+}

@@ -93,7 +93,7 @@ console.log(form ,"sdasdasd");
 
     <div className="login__brand">
       <div className="login__logo">+</div>
-      <div>
+      <div className="content_text">
         <h3>MedCore</h3>
         <span>ENTERPRISE</span>
       </div>
@@ -164,13 +164,6 @@ console.log(form ,"sdasdasd");
 
           <button className="login__button">Sign in</button>
 
-          <div className="login__divider">
-            <span>or</span>
-          </div>
-
-          <button className="login__google">
-            Continue with Google SSO
-          </button>
 
           <p className="login__footer">
             Protected by HIPAA-compliant infrastructure.
