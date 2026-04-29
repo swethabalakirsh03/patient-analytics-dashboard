@@ -1,0 +1,420 @@
+.patients {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* TOP */
+
+.patients__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.patients__filters,
+.patients__actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* FILTER */
+
+.filter {
+  height: 38px;
+  padding: 0 16px;
+
+  border-radius: 999px;
+  border: 1px solid #ddd6cf;
+
+  background: #fff;
+
+  cursor: pointer;
+
+  &.active {
+    background: #145243;
+    color: white;
+    border-color: #145243;
+  }
+}
+
+/* TOGGLE */
+
+.viewToggle {
+  display: flex;
+  background: #fff;
+  border: 1px solid #ddd6cf;
+  border-radius: 12px;
+  overflow: hidden;
+
+  button {
+    height: 38px;
+    padding: 0 14px;
+
+    border: none;
+    background: transparent;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    cursor: pointer;
+
+    &.active {
+      background: #f3f4f6;
+      font-weight: 600;
+    }
+  }
+}
+
+/* ADD BTN */
+
+.addBtn {
+  height: 40px;
+  padding: 0 18px;
+
+  border: none;
+  border-radius: 12px;
+
+  background: #145243;
+  color: white;
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.patients__table {
+  background: #fff;
+  border: 1px solid #e7e1da;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 12px 16px;
+  text-align: left;
+  white-space: nowrap;
+}
+
+th {
+  font-size: 11px;
+  font-weight: 600;
+  color: #8b837b;
+  letter-spacing: 0.4px;
+
+  border-bottom: 1px solid #ece8e3;
+}
+
+td {
+  font-size: 13px;
+  color: #111827;
+
+  border-bottom: 1px solid #f2efeb;
+}
+
+/* PATIENT */
+
+.patient {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+
+  strong {
+    font-size: 13px;
+    font-weight: 600;
+  }
+
+  span {
+    font-size: 11px;
+    color: #8b837b;
+  }
+}
+
+/* STATUS */
+
+.status {
+  width: fit-content;
+
+  padding: 4px 10px;
+
+  border-radius: 999px;
+
+  font-size: 11px;
+  font-weight: 600;
+
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  &::before {
+    content: "";
+
+    width: 6px;
+    height: 6px;
+
+    border-radius: 50%;
+  }
+
+  &.critical {
+    background: #fee2e2;
+    color: #dc2626;
+
+    &::before {
+      background: #dc2626;
+    }
+  }
+
+  &.monitoring {
+    background: #fef3c7;
+    color: #d97706;
+
+    &::before {
+      background: #d97706;
+    }
+  }
+
+  &.stable {
+    background: #dcfce7;
+    color: #16a34a;
+
+    &::before {
+      background: #16a34a;
+    }
+  }
+
+  &.discharged {
+    background: #eef2f7;
+    color: #64748b;
+
+    &::before {
+      background: #64748b;
+    }
+  }
+}
+/* RISK */
+
+.risk {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-direction: row;
+
+  span {
+    font-size: 11px;
+    color: #6b6560;
+  }
+}
+
+.risk__bar {
+  width: 72px;
+  height: 6px;
+
+  background: #ece8e3;
+  border-radius: 999px;
+}
+
+.risk__fill {
+  height: 100%;
+  border-radius: inherit;
+  background: #145243;
+}
+
+/* ROW HEIGHT */
+
+tbody tr {
+  height: 58px;
+}
+
+tbody tr:hover {
+  background: #faf9f7;
+}
+
+/* GRID */
+
+.patients__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+/* CARD */
+
+.patientCard {
+  background: #fff;
+
+  border: 1px solid #e7e1da;
+  border-radius: 18px;
+
+  padding: 18px;
+
+  transition: 0.2s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+  }
+}
+
+/* TOP */
+
+.patientCard__top {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+
+  margin-bottom: 18px;
+}
+
+/* AVATAR */
+
+.patientCard__avatar {
+  width: 42px;
+  height: 42px;
+
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 15px;
+  font-weight: 700;
+
+  flex-shrink: 0;
+
+  &.critical {
+    background: #fee2e2;
+    color: #dc2626;
+  }
+
+  &.monitoring {
+    background: #fef3c7;
+    color: #d97706;
+  }
+
+  &.stable {
+    background: #dcfce7;
+    color: #16a34a;
+  }
+
+  &.discharged {
+    background: #eef2f7;
+    color: #64748b;
+  }
+}
+
+/* HEADER INFO */
+
+.patientCard__header {
+  flex: 1;
+
+  h3 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #111827;
+
+    margin-bottom: 3px;
+  }
+
+  span {
+    font-size: 12px;
+    color: #8b837b;
+  }
+}
+
+/* STATUS */
+
+.patientCard .status {
+  margin-top: 5px;
+}
+
+/* INFO GRID */
+
+.patientCard__info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7px 14px;
+
+  margin-bottom: 18px;
+}
+
+.info__item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+
+  label {
+    font-size: 11px;
+    color: #9b938c;
+  }
+
+  strong {
+    font-size: 14px;
+    color: #111827;
+    font-weight: 600;
+  }
+}
+
+/* FOOTER */
+
+.patientCard__footer {
+  padding-top: 14px;
+
+  border-top: 1px solid #f0ece7;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* RISK */
+
+.patientCard .risk {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.patientCard .risk__bar {
+  width: 78px;
+  height: 6px;
+
+  background: #ece8e3;
+
+  border-radius: 999px;
+
+  overflow: hidden;
+}
+
+.patientCard .risk__fill {
+  height: 100%;
+  border-radius: inherit;
+}
+
+.patientCard .risk span {
+  font-size: 12px;
+  color: #6b6560;
+}
+
+/* VIEW */
+
+.viewBtn {
+  font-size: 13px;
+  font-weight: 500;
+
+  color: #145243;
+
+  text-decoration: none;
+}

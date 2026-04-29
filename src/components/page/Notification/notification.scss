@@ -1,0 +1,164 @@
+.notificationsPage {
+  padding: 20px;
+  background: #f5f3ef;
+  min-height: fit-content;
+}
+
+.topBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 10px;
+
+  h1 {
+    font-size: 12px;
+    margin-bottom: 6px;
+    color: #111827;
+  }
+
+  p {
+    color: #6b7280;
+    font-size: 9px;
+  }
+}
+
+.topActions {
+  display: flex;
+  gap: 12px;
+}
+
+.outlineBtn {
+    height: 35px;
+    padding: 0 13px;
+    border-radius: 12px;
+    border: 1px solid #d1d5db;
+    background: white;
+    color: #111827;
+    font-size: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+  &:hover {
+    background: #f3f4f6;
+  }
+}
+
+.notificationWrapper {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+.tabs {
+  display: flex;
+  gap: 12px;
+  padding: 18px 20px;
+  border-bottom: 1px solid #ececec;
+}
+
+.tab {
+  border: 1px solid #d1d5db;
+    background: #f9fafb;
+    padding: 4px 12px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 11px;
+    font-weight: 600;
+    transition: 0.2s ease;
+    letter-spacing: -0.2px;
+
+  &:hover {
+    background: #f3f4f6;
+  }
+
+  &.active {
+    background: #e7f3ee;
+    border-color: #145243;
+    color: #145243;
+  }
+}
+
+.notificationList {
+  overflow-y: auto;
+}
+
+.notificationCard {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+
+  gap: 12px;
+
+  padding: 12px 14px;
+
+  border-bottom: 1px solid #f1f1f1;
+
+  &:last-child {
+    border-bottom: none;
+  }
+}
+
+.left {
+  display: flex;
+  gap: 16px;
+  flex: 1;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #145243;
+  margin-top: 5px;
+}
+
+.content {
+  h3 {
+    font-size: 12px;
+    margin-bottom: 10px;
+    color: #111827;
+    font-weight: 600;
+  }
+
+  p {
+    color: #4b5563;
+    line-height: 1.6;
+        font-size: 11px;
+
+  }
+
+  span {
+    font-size: 10px;
+    color: #9ca3af;
+  }
+}
+
+.badge {
+  padding: 3px 12px;
+    border-radius: 999px;
+    font-size: 10px;
+    font-weight: 600;
+        line-height: 1.6;
+
+
+  &.critical {
+    background: #fee2e2;
+    color: #dc2626;
+  }
+
+  &.warning {
+    background: #fef3c7;
+    color: #d97706;
+  }
+
+  &.info {
+    background: #dcfce7;
+    color: #16a34a;
+  }
+
+  &.system {
+    background: #f3f4f6;
+    color: #6b7280;
+  }
+}

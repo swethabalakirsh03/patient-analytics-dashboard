@@ -1,0 +1,166 @@
+// BottomSection.scss
+
+.dashboard__bottom {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.bottom__card {
+  background: #fff;
+  border: 1px solid #e7e1da;
+
+  border-radius: 18px;
+
+  padding: 24px;
+
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.03);
+}
+
+.bottom__header {
+  margin-bottom: 24px;
+
+  h3 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 6px;
+  }
+
+  p {
+    font-size: 13px;
+    color: #8b837b;
+  }
+}
+
+/* ACTIVITY */
+
+.activity__item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+
+  padding: 14px 0;
+
+  border-bottom: 1px solid #ece8e3;
+
+  &:last-child {
+    border-bottom: none;
+  }
+}
+
+.activity__icon {
+  width: 32px;
+  height: 32px;
+
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  &.red {
+    background: #fde8e8;
+    color: #b42318;
+  }
+
+  &.green {
+    background: #e5f4ec;
+    color: #25634d;
+  }
+
+  &.light {
+    background: #e7f6ea;
+    color: #2d7b69;
+  }
+
+  &.yellow {
+    background: #fff3d6;
+    color: #b35a00;
+  }
+}
+
+.activity__content {
+  h4 {
+    font-size: 14px;
+    color: #111827;
+    margin-bottom: 6px;
+    font-weight: 500;
+  }
+
+  span {
+    font-size: 12px;
+    color: #8b837b;
+  }
+}
+
+/* SCHEDULE */
+
+.schedule__item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  padding: 14px 0;
+
+  border-bottom: 1px solid #ece8e3;
+
+  &:last-child {
+    border-bottom: none;
+  }
+}
+
+.time {
+  min-width: 52px;
+
+  background: #f4f7f3;
+  border-radius: 6px;
+
+  padding: 6px 8px;
+
+  font-size: 13px;
+  font-weight: 600;
+  color: #25634d;
+
+  text-align: center;
+}
+
+.schedule__content {
+  flex: 1;
+
+  h4 {
+    font-size: 15px;
+    color: #111827;
+    margin-bottom: 4px;
+    font-weight: 600;
+  }
+
+  span {
+    font-size: 12px;
+    color: #8b837b;
+  }
+}
+
+.status {
+  padding: 6px 12px;
+
+  border-radius: 999px;
+
+  font-size: 12px;
+  font-weight: 600;
+
+  background: #ece8e3;
+  color: #6b6560;
+
+  &.green {
+    background: #dcf5e7;
+    color: #25634d;
+  }
+
+  &.yellow {
+    background: #fff3d6;
+    color: #b35a00;
+  }
+}

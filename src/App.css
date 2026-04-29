@@ -1,0 +1,73 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap");
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+
+
+body {
+  font-family: "Inter", sans-serif !important;
+
+  background-color: #f9fafb;
+  color: #111827;
+  line-height: 1.5;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+input {
+  font-family: inherit;
+  outline: none;
+}
+/* Chrome, Edge */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+:root {
+  --primary: #1f6f5b;
+  --secondary: #7fd1b9;
+  --bg: #f9fafb;
+  --text: #111827;
+  --border: #e5e7eb;
+}
+.main{
+      width: 100%;
+}
+.content_{
+ padding: 20px;
+    background-color: #f5f3ef;
+    overflow-y: auto;
+    overflow-x: hidden;
+    height: calc(100% - 50px);
+}

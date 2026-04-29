@@ -1,0 +1,94 @@
+.dashboard__cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 8px;
+}
+
+.card {
+  position: relative;
+  overflow: hidden;
+
+  background: #fff;
+  border: 1px solid #e7e1da;
+
+  border-radius: 14px;
+
+  padding: 16px;
+
+  min-height: 130px;
+
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.03);
+
+  .card__shape {
+    position: absolute;
+    top: -28px;
+    right: -28px;
+
+    width: 85px;
+    height: 85px;
+
+    border-radius: 50%;
+
+    background: rgba(0, 0, 0, 0.03);
+  }
+
+  .card__icon {
+    width: 30px;
+    height: 30px;
+
+    border-radius: 8px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 14px;
+
+    svg {
+      width: 15px;
+      height: 15px;
+    }
+
+    &.green {
+      background: #e5f0ea;
+      color: #25634d;
+    }
+
+    &.blue {
+      background: #e5edfb;
+      color: #2950b8;
+    }
+
+    &.orange {
+      background: #f8ecd2;
+      color: #b35a00;
+    }
+
+    &.purple {
+      background: #ede7fb;
+      color: #6b46c1;
+    }
+  }
+
+  h4 {
+    font-size: 12px;
+    font-weight: 500;
+    color: #7b746d;
+    margin-bottom: 8px;
+  }
+
+  h2 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 8px;
+    line-height: 1;
+  }
+
+  p {
+    font-size: 11px;
+    color: #25634d;
+    font-weight: 500;
+  }
+}
