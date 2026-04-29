@@ -5,7 +5,7 @@ import { ProtectedRoutes, PublicRoutes } from "./ProtectedRoutes";
 import Analytics from "../components/page/Analytics/Analytics";
 import Dashboard from "../components/page/Dashboard/Dashboard";
 import Patient_Management from "../components/page/Patient_Management/Patient_Management";
-import Notifications from "../components/page/Notification/notifications";
+import Notifications from "../components/page/Notification/Notifications";
 
 
 const NotFound = () => {
