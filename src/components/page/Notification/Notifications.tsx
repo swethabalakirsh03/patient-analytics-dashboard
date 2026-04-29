@@ -31,7 +31,7 @@ const notifications = [
 
 const Notifications = () => {
 
-    
+
 const handleNotify = async () => {
   await showNotification(
     "Critical Alert",
